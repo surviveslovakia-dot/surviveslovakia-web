@@ -113,17 +113,45 @@ a:focus-visible{outline:3px solid #FFB900;outline-offset:3px}
 .s[aria-pressed=true]{background:#FFB900;color:#14120F}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (max-width:700px){.ss-nav{order:3;width:100%;justify-content:space-between}}
+
+body.gal .web{display:none}
+#galeria{color:#F4EEE2;font-family:Saira,sans-serif;max-width:1640px;margin:0 auto;padding:0 clamp(12px,3vw,48px) 64px}
+.gn{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0}
+.gn a{display:inline-flex;align-items:center;min-height:44px;color:#F4EEE2;text-decoration:none;font-weight:600;font-size:17px}
+.gn .pod{background:#FFB900;color:#14120F;padding:0 18px;border-radius:6px}
+.gh{font:800 clamp(48px,7vw,96px)/1 'Saira Condensed',sans-serif;text-transform:uppercase;margin:24px 0 12px;outline:0}
+.gp{font-size:18px;line-height:1.5;color:#C9C2B6;margin:0 0 24px}
+.kk{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.k{min-height:44px;padding:0 16px;border:2px solid #6F685D;border-radius:6px;background:transparent;color:#F4EEE2;font:600 16px Saira,sans-serif;cursor:pointer}
+.k[aria-pressed=true]{background:#FFB900;border-color:#FFB900;color:#14120F}
+#mriezka{display:flex;flex-wrap:wrap;gap:8px;--v:340px}
+#mriezka::after{content:'';flex:999 1 0}
+.g{position:relative;display:block;flex:var(--r) 1 calc(var(--r)*var(--v));max-width:calc(var(--r)*var(--v)*2.2);aspect-ratio:var(--r);overflow:hidden;border-radius:4px;background:#26221E}
+.g[hidden]{display:none}
+.g img{width:100%;height:100%;object-fit:cover;display:block}
+.g span{position:absolute;left:0;bottom:0;right:0;padding:8px 12px;background:rgba(15,12,14,.78);color:#F4EEE2;font-size:15px;opacity:0}
+.g:hover span,.g:focus-visible span{opacity:1}
+#velka{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0D0B0A;color:#F4EEE2;font-family:Saira,sans-serif;overflow:hidden}
+#pas{display:flex;height:calc(100dvh - 64px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:0}
+#pas::-webkit-scrollbar{display:none}
+#pas div{flex:0 0 100%;min-width:0;height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center}
+#pas img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+#popis{margin:0;height:64px;display:flex;align-items:center;justify-content:center;font-size:17px;padding:0 16px;text-align:center;box-sizing:border-box}
+#velka button{position:absolute;width:52px;height:52px;border:0;border-radius:6px;background:rgba(20,18,15,.82);color:#F4EEE2;font:500 34px/1 Saira,sans-serif;cursor:pointer}
+#pred{left:12px;top:calc(50% - 58px)}#dalej{right:12px;top:calc(50% - 58px)}#zavri{right:12px;top:12px}
+@media(max-width:900px){#mriezka{--v:230px}}
+@media(max-width:600px){#mriezka{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:6px}#mriezka::after{display:none}#mriezka .g{max-width:none;aspect-ratio:4/5}#mriezka .s2{grid-column:span 2;aspect-ratio:16/9}.g span{display:none}}
 </style>
 </head>
 <body>
-<div style="background: #14120F; color: #F4EEE2; font-family: 'Saira', sans-serif; min-width: 0; overflow-x: hidden">
+<div class="web"><div style="background: #14120F; color: #F4EEE2; font-family: 'Saira', sans-serif; min-width: 0; overflow-x: hidden">
 
 <header style="position: relative; min-height: 780px; display: flex; flex-direction: column; background: #1D1A1C">
 <img src="img/barb.jpg" width="1920" height="1080" alt="Barbakan v Banskej Bystrici pri západe slnka, záber z prostredia hry" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 78% center">
 <div style="position: absolute; inset: 0; background: rgba(15, 12, 14, 0.52)"></div>
 <nav aria-label="Hlavná navigácia" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; padding: 18px max(clamp(20px, 5vw, 72px), calc((100% - 1240px) / 2))">
 <img src="img/znacka.png" width="420" height="358" alt="" style="width: 58px; height: auto; margin-right: auto">
-<div class="ss-nav" style="display: flex; gap: 4px 28px"><a href="#hra" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">O hre</a><a href="#zabery" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Zábery</a><a href="#stav" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Stav vývoja</a><a href="#devlog" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Devlog</a></div>
+<div class="ss-nav" style="display: flex; gap: 4px 28px"><a href="#hra" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">O hre</a><a href="#galeria" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Galéria</a><a href="#stav" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Stav vývoja</a><a href="#devlog" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Devlog</a></div>
 <a href="#podpora" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; background: #FFB900; color: #14120F; font-weight: 600; font-size: 17px; text-decoration: none; border-radius: 6px; min-height: 44px; padding: 0 18px">Podporiť hru</a>
 </nav>
 <div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 24px; padding: 40px max(clamp(20px, 5vw, 72px), calc((100% - 1240px) / 2)) 72px">
@@ -166,7 +194,9 @@ a:focus-visible{outline:3px solid #FFB900;outline-offset:3px}
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/vlak.jpg" width="900" height="1125" alt="Výklad kaviarne Nočný vlak so žltými stoličkami" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Espresso Nočný vlak</figcaption></figure>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/horna.jpg" width="900" height="1125" alt="Žltá rohová budova s vežičkami na Hornej ulici" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Horná ulica</figcaption></figure>
 <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/vecer.jpg" width="1080" height="1350" alt="Prázdne námestie s hodinovou vežou pri západe slnka" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Večer na námestí</figcaption></figure>
-</div></div></section>
+</div>
+<a href="#galeria" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; background: #FFB900; color: #14120F; font-weight: 600; font-size: 17px; text-decoration: none; border-radius: 6px">Celá galéria, 54 záberov</a>
+</div></section>
 
 <section id="stav" style="background: #EFE8DA; color: #1B1815; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(40px, 5.4vw, 72px); color: #1B1815">Kde práve sme</h2>
@@ -224,8 +254,71 @@ a:focus-visible{outline:3px solid #FFB900;outline-offset:3px}
 <span style="margin-right: auto; max-width: 34em; line-height: 1.5">© 2026 Survive Slovakia<br>Web nepoužíva cookies ani meranie návštevnosti. Beží na GitHub Pages, ktorý z bezpečnostných dôvodov ukladá IP adresy.</span>
 <a href="https://www.instagram.com/surviveslovakia/" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2">Instagram</a><a href="https://www.tiktok.com/@survive_slovakia" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2">TikTok</a><a href="https://www.youtube.com/@surviveslovakia" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2">YouTube</a><a href="mailto:surviveslovakia@gmail.com" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2">surviveslovakia@gmail.com</a>
 </div></footer>
+</div></div>
+<div id="galeria" hidden>
+<nav class="gn" aria-label="Galéria"><a class="spat" href="#zabery">‹ Späť na web</a><a class="pod" href="#podpora">Podporiť hru</a></nav>
+<h1 class="gh" tabindex="-1">Galéria</h1>
+<p class="gp">Všetky zábery sú priamo z hry. Hra je vo vývoji, preto sa ešte môžu zmeniť.</p>
+<div class="kk" role="group" aria-label="Vybrať zábery"><button type="button" class="k" data-k="" aria-pressed="true">Všetko 54</button><button type="button" class="k" data-k="n" aria-pressed="false">Námestie 15</button><button type="button" class="k" data-k="u" aria-pressed="false">Ulice 21</button><button type="button" class="k" data-k="p" aria-pressed="false">Pamiatky 8</button><button type="button" class="k" data-k="d" aria-pressed="false">Detaily 10</button></div>
+<div id="mriezka"><a class="g s2" href="img/galeria/01.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/01m.webp" width="996" height="560" alt="Námestie SNP, záber z hry"><span>Námestie SNP</span></a>
+<a class="g" href="img/galeria/02.webp" data-k="p" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/02m.webp" width="448" height="560" alt="Barbakan, záber z hry"><span>Barbakan</span></a>
+<a class="g" href="img/galeria/03.webp" data-k="n" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/03m.webp" width="448" height="560" alt="Večer na námestí, záber z hry"><span>Večer na námestí</span></a>
+<a class="g" href="img/galeria/04.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/04m.webp" width="448" height="560" alt="Súd na Skuteckého ulici, záber z hry"><span>Súd na Skuteckého ulici</span></a>
+<a class="g s2" href="img/galeria/05.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/05m.webp" width="996" height="560" alt="Námestie SNP zhora, záber z hry"><span>Námestie SNP zhora</span></a>
+<a class="g" href="img/galeria/06.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/06m.webp" width="448" height="560" alt="Prechádzka Dolnou ulicou, záber z hry"><span>Prechádzka Dolnou ulicou</span></a>
+<a class="g" href="img/galeria/07.webp" data-k="u" data-w="1080" data-h="1620" style="--r:0.666"><img loading="lazy" src="img/galeria/07m.webp" width="373" height="560" alt="Budova s vežičkou, záber z hry"><span>Budova s vežičkou</span></a>
+<a class="g s2" href="img/galeria/08.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/08m.webp" width="996" height="560" alt="Fontána na námestí, záber z hry"><span>Fontána na námestí</span></a>
+<a class="g" href="img/galeria/09.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/09m.webp" width="448" height="560" alt="Plaketa s menami prvých followerov, záber z hry"><span>Plaketa s menami prvých followerov</span></a>
+<a class="g" href="img/galeria/10.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/10m.webp" width="448" height="560" alt="Espresso Nočný vlak, záber z hry"><span>Espresso Nočný vlak</span></a>
+<a class="g s2" href="img/galeria/11.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/11m.webp" width="996" height="560" alt="Mariánsky stĺp a Hodinová veža, záber z hry"><span>Mariánsky stĺp a Hodinová veža</span></a>
+<a class="g" href="img/galeria/12.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/12m.webp" width="448" height="560" alt="So psom na Dolnej, záber z hry"><span>So psom na Dolnej</span></a>
+<a class="g" href="img/galeria/13.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/13m.webp" width="448" height="560" alt="Horná ulica, záber z hry"><span>Horná ulica</span></a>
+<a class="g s2" href="img/galeria/14.webp" data-k="u" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/14m.webp" width="996" height="560" alt="Dolná ulica, záber z hry"><span>Dolná ulica</span></a>
+<a class="g" href="img/galeria/15.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/15m.webp" width="448" height="560" alt="Káva na terase, záber z hry"><span>Káva na terase</span></a>
+<a class="g" href="img/galeria/16.webp" data-k="n" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/16m.webp" width="448" height="560" alt="Námestie SNP z veže, záber z hry"><span>Námestie SNP z veže</span></a>
+<a class="g" href="img/galeria/17.webp" data-k="p" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/17m.webp" width="448" height="560" alt="Kostol na Dolnej, záber z hry"><span>Kostol na Dolnej</span></a>
+<a class="g s2" href="img/galeria/18.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/18m.webp" width="996" height="560" alt="Beh okolo fontány, záber z hry"><span>Beh okolo fontány</span></a>
+<a class="g" href="img/galeria/19.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/19m.webp" width="448" height="560" alt="Horná a veža Barbakanu, záber z hry"><span>Horná a veža Barbakanu</span></a>
+<a class="g" href="img/galeria/20.webp" data-k="p" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/20m.webp" width="448" height="560" alt="Ciferník Hodinovej veže, záber z hry"><span>Ciferník Hodinovej veže</span></a>
+<a class="g s2" href="img/galeria/21.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/21m.webp" width="996" height="560" alt="Kaviareň Pod lipou, záber z hry"><span>Kaviareň Pod lipou</span></a>
+<a class="g" href="img/galeria/22.webp" data-k="p" data-w="1080" data-h="1620" style="--r:0.666"><img loading="lazy" src="img/galeria/22m.webp" width="373" height="560" alt="Pred Barbakanom, záber z hry"><span>Pred Barbakanom</span></a>
+<a class="g" href="img/galeria/23.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/23m.webp" width="448" height="560" alt="Kapitulská ulica, záber z hry"><span>Kapitulská ulica</span></a>
+<a class="g s2" href="img/galeria/24.webp" data-k="u" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/24m.webp" width="996" height="560" alt="Dolná ulica zhora, záber z hry"><span>Dolná ulica zhora</span></a>
+<a class="g" href="img/galeria/25.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/25m.webp" width="448" height="560" alt="Kroky po dlažbe, záber z hry"><span>Kroky po dlažbe</span></a>
+<a class="g" href="img/galeria/26.webp" data-k="p" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/26m.webp" width="448" height="560" alt="Thurzov dom, záber z hry"><span>Thurzov dom</span></a>
+<a class="g s2" href="img/galeria/27.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/27m.webp" width="996" height="560" alt="Námestie s ľuďmi, záber z hry"><span>Námestie s ľuďmi</span></a>
+<a class="g" href="img/galeria/28.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/28m.webp" width="448" height="560" alt="Horná Strieborná, záber z hry"><span>Horná Strieborná</span></a>
+<a class="g" href="img/galeria/29.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/29m.webp" width="448" height="560" alt="Voda vo fontáne, záber z hry"><span>Voda vo fontáne</span></a>
+<a class="g" href="img/galeria/30.webp" data-k="u" data-w="1080" data-h="1620" style="--r:0.666"><img loading="lazy" src="img/galeria/30m.webp" width="373" height="560" alt="Biela budova s vežičkou, záber z hry"><span>Biela budova s vežičkou</span></a>
+<a class="g s2" href="img/galeria/31.webp" data-k="u" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/31m.webp" width="996" height="560" alt="Začiatok Dolnej ulice, záber z hry"><span>Začiatok Dolnej ulice</span></a>
+<a class="g" href="img/galeria/32.webp" data-k="p" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/32m.webp" width="448" height="560" alt="Socha a hodiny, záber z hry"><span>Socha a hodiny</span></a>
+<a class="g" href="img/galeria/33.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/33m.webp" width="448" height="560" alt="Farebné domy na Dolnej, záber z hry"><span>Farebné domy na Dolnej</span></a>
+<a class="g" href="img/galeria/34.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/34m.webp" width="448" height="560" alt="Skuteckého ulica zhora, záber z hry"><span>Skuteckého ulica zhora</span></a>
+<a class="g s2" href="img/galeria/35.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/35m.webp" width="996" height="560" alt="Beh popri terasách, záber z hry"><span>Beh popri terasách</span></a>
+<a class="g" href="img/galeria/36.webp" data-k="p" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/36m.webp" width="448" height="560" alt="Dom s kupolou, záber z hry"><span>Dom s kupolou</span></a>
+<a class="g" href="img/galeria/37.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/37m.webp" width="448" height="560" alt="Lampa s kvetmi, záber z hry"><span>Lampa s kvetmi</span></a>
+<a class="g" href="img/galeria/38.webp" data-k="u" data-w="1080" data-h="1620" style="--r:0.666"><img loading="lazy" src="img/galeria/38m.webp" width="373" height="560" alt="Komenského ulica, záber z hry"><span>Komenského ulica</span></a>
+<a class="g s2" href="img/galeria/39.webp" data-k="u" data-w="1600" data-h="900" style="--r:1.779"><img loading="lazy" src="img/galeria/39m.webp" width="996" height="560" alt="Skuteckého ulica, záber z hry"><span>Skuteckého ulica</span></a>
+<a class="g" href="img/galeria/40.webp" data-k="n" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/40m.webp" width="448" height="560" alt="Kvety pri Thurzovom dome, záber z hry"><span>Kvety pri Thurzovom dome</span></a>
+<a class="g" href="img/galeria/41.webp" data-k="p" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/41m.webp" width="448" height="560" alt="Stĺpy katedrály, záber z hry"><span>Stĺpy katedrály</span></a>
+<a class="g s2" href="img/galeria/42.webp" data-k="n" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/42m.webp" width="996" height="560" alt="Terasy na námestí, záber z hry"><span>Terasy na námestí</span></a>
+<a class="g" href="img/galeria/43.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/43m.webp" width="448" height="560" alt="Výtlk na Hornej, záber z hry"><span>Výtlk na Hornej</span></a>
+<a class="g" href="img/galeria/44.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/44m.webp" width="448" height="560" alt="Bistro Čmeliak, záber z hry"><span>Bistro Čmeliak</span></a>
+<a class="g s2" href="img/galeria/45.webp" data-k="u" data-w="1600" data-h="900" style="--r:1.779"><img loading="lazy" src="img/galeria/45m.webp" width="996" height="560" alt="Komenského ulica, záber z hry"><span>Komenského ulica</span></a>
+<a class="g" href="img/galeria/46.webp" data-k="n" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/46m.webp" width="448" height="560" alt="Oddych pri fontáne, záber z hry"><span>Oddych pri fontáne</span></a>
+<a class="g" href="img/galeria/47.webp" data-k="u" data-w="1080" data-h="1620" style="--r:0.666"><img loading="lazy" src="img/galeria/47m.webp" width="373" height="560" alt="Cikkerova ulica, záber z hry"><span>Cikkerova ulica</span></a>
+<a class="g s2" href="img/galeria/48.webp" data-k="u" data-w="1920" data-h="1080" style="--r:1.779"><img loading="lazy" src="img/galeria/48m.webp" width="996" height="560" alt="Žltý dom na Hornej, záber z hry"><span>Žltý dom na Hornej</span></a>
+<a class="g" href="img/galeria/49.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/49m.webp" width="448" height="560" alt="Brána na Dolnej, záber z hry"><span>Brána na Dolnej</span></a>
+<a class="g" href="img/galeria/50.webp" data-k="n" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/50m.webp" width="448" height="560" alt="Domy a terasy, záber z hry"><span>Domy a terasy</span></a>
+<a class="g" href="img/galeria/51.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/51m.webp" width="448" height="560" alt="Výklad s oblečením, záber z hry"><span>Výklad s oblečením</span></a>
+<a class="g" href="img/galeria/52.webp" data-k="n" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/52m.webp" width="448" height="560" alt="Fontána v protisvetle, záber z hry"><span>Fontána v protisvetle</span></a>
+<a class="g" href="img/galeria/53.webp" data-k="d" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/53m.webp" width="448" height="560" alt="Nápis Pod lipou, záber z hry"><span>Nápis Pod lipou</span></a>
+<a class="g" href="img/galeria/54.webp" data-k="u" data-w="1080" data-h="1350" style="--r:0.800"><img loading="lazy" src="img/galeria/54m.webp" width="448" height="560" alt="Lazovná ulica, záber z hry"><span>Lazovná ulica</span></a>
 </div>
-
+</div>
+<dialog id="velka" aria-label="Zväčšený záber"><div id="pas" tabindex="-1"></div>
+<p id="popis" aria-live="polite"></p>
+<button type="button" id="pred" aria-label="Predchádzajúci záber">‹</button><button type="button" id="dalej" aria-label="Ďalší záber">›</button><button type="button" id="zavri" aria-label="Zavrieť">×</button></dialog>
 <script>
 (function () {
   var KOFI = '', freq = 'raz', sum = 5, $ = function (q) { return document.querySelectorAll(q); };
@@ -246,6 +339,44 @@ a:focus-visible{outline:3px solid #FFB900;outline-offset:3px}
     if (KOFI) { msg.textContent = 'Sumu potvrdíš na Ko-fi.'; window.open(KOFI, '_blank', 'noopener'); }
     else msg.textContent = 'Príspevky ešte len pripravujeme. Ďakujeme, že chceš pomôcť.';
   };
+})();
+
+(function () {
+  var q = function (s) { return document.querySelectorAll(s); }, web = q('.web')[0], gal = q('#galeria')[0], dlg = q('#velka')[0], pas = q('#pas')[0], popis = q('#popis')[0];
+  var karty = [].slice.call(q('.g')), vidno = karty, teraz = 0, odkial = 0;
+  function ukaz() {
+    var g = location.hash === '#galeria', bolo = !gal.hidden;
+    gal.hidden = !g; document.body.classList.toggle('gal', g);
+    if (dlg.open) dlg.close();
+    if (g && !bolo) { window.scrollTo({ top: 0, behavior: 'instant' }); }
+    else if (!g && bolo && location.hash.length > 1) { var e = document.getElementById(location.hash.slice(1)); if (e) e.scrollIntoView({ behavior: 'instant' }); }
+  }
+  addEventListener('hashchange', ukaz); ukaz();
+  q('.k').forEach(function (b) { b.onclick = function () {
+    q('.k').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    vidno = karty.filter(function (c) { var ok = !b.dataset.k || c.dataset.k === b.dataset.k; c.hidden = !ok; return ok; });
+  }; });
+  function nacitaj(i) {
+    teraz = i;
+    [i, i + 1, i - 1].forEach(function (n) { var im = pas.children[n] && pas.children[n].firstChild; if (im && !im.getAttribute('src')) im.src = im.dataset.src; });
+    popis.textContent = vidno[i].textContent + '  ·  ' + (i + 1) + ' z ' + vidno.length;
+    q('#pred')[0].hidden = i === 0; q('#dalej')[0].hidden = i === vidno.length - 1;
+  }
+  function chod(i, hned) {
+    if (i < 0 || i >= vidno.length) return;
+    nacitaj(i); pas.scrollTo({ left: i * pas.clientWidth, behavior: hned || matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth' });
+  }
+  karty.forEach(function (c) { c.onclick = function (e) {
+    if (e.ctrlKey || e.metaKey || !dlg.showModal) return;
+    e.preventDefault(); pas.textContent = '';
+    vidno.forEach(function (v) { var d = document.createElement('div'), im = document.createElement('img'); im.dataset.src = v.getAttribute('href'); im.width = v.dataset.w; im.height = v.dataset.h; im.alt = v.textContent; d.appendChild(im); pas.appendChild(d); });
+    dlg.showModal(); document.documentElement.style.overflow = 'hidden'; pas.focus(); odkial = c; chod(vidno.indexOf(c), true);
+  }; });
+  var cas; pas.addEventListener('scroll', function () { clearTimeout(cas); cas = setTimeout(function () { var i = Math.round(pas.scrollLeft / pas.clientWidth); if (dlg.open && i !== teraz && vidno[i]) nacitaj(i); }, 90); });
+  addEventListener('resize', function () { if (dlg.open) chod(teraz, true); });
+  q('#pred')[0].onclick = function () { chod(teraz - 1); }; q('#dalej')[0].onclick = function () { chod(teraz + 1); }; q('#zavri')[0].onclick = function () { dlg.close(); };
+  dlg.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') { e.preventDefault(); chod(teraz - 1); } if (e.key === 'ArrowRight') { e.preventDefault(); chod(teraz + 1); } });
+  dlg.addEventListener('close', function () { document.documentElement.style.overflow = ''; if (vidno[teraz] && !gal.hidden) vidno[teraz].focus({ preventScroll: false }); });
 })();
 </script>
 </body>
