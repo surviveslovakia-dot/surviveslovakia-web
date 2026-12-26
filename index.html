@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survive Slovakia | Prežiješ Slovensko?</title>
+<meta name="description" content="Hra zo skutočného Slovenska v mierke 1 : 1. Začíname Banskou Bystricou, dom po dome.">
+<link rel="canonical" href="https://surviveslovakia.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:url" content="https://surviveslovakia.com/">
+<meta property="og:title" content="Survive Slovakia | Prežiješ Slovensko?">
+<meta property="og:description" content="Hra zo skutočného Slovenska v mierke 1 : 1. Začíname Banskou Bystricou, dom po dome.">
+<meta property="og:image" content="https://surviveslovakia.com/img/zdielanie.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14120F">
+<link rel="icon" type="image/png" href="img/ikona.png">
+<style>
+@font-face {
+  font-family: 'Saira';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(pismo/1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Saira';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(pismo/2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Saira';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(pismo/1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Saira';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(pismo/2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Saira';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(pismo/1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Saira';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(pismo/2.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Saira Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(pismo/3.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Saira Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(pismo/4.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Saira Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(pismo/5.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Saira Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(pismo/6.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+body{margin:0;background:#14120F}
+img{height:auto}
+a:hover{filter:brightness(1.1)}
+a:focus-visible{outline:3px solid #FFB900;outline-offset:3px}
+.f,.s{border:2px solid #6F685D;border-radius:6px;background:transparent;color:#F4EEE2;cursor:pointer;font:600 17px Saira,sans-serif;min-height:48px}
+.s{font:800 34px 'Saira Condensed',sans-serif;min-height:76px}
+.f[aria-pressed=true],.s[aria-pressed=true]{border-color:#FFB900}
+.s[aria-pressed=true]{background:#FFB900;color:#14120F}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (max-width:700px){.ss-nav{order:3;width:100%;justify-content:space-between}}
+</style>
+</head>
+<body>
+<div style="background: #14120F; color: #F4EEE2; font-family: 'Saira', sans-serif; min-width: 0; overflow-x: hidden">
+
+<header style="position: relative; min-height: 780px; display: flex; flex-direction: column; background: #1D1A1C">
+<img src="img/barb.jpg" width="1920" height="1080" alt="Barbakan v Banskej Bystrici pri západe slnka, záber z prostredia hry" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 78% center">
+<div style="position: absolute; inset: 0; background: rgba(15, 12, 14, 0.52)"></div>
+<nav aria-label="Hlavná navigácia" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; padding: 18px max(clamp(20px, 5vw, 72px), calc((100% - 1240px) / 2))">
+<img src="img/znacka.png" width="420" height="358" alt="" style="width: 58px; height: auto; margin-right: auto">
+<div class="ss-nav" style="display: flex; gap: 4px 28px"><a href="#hra" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">O hre</a><a href="#zabery" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Zábery</a><a href="#stav" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Stav vývoja</a><a href="#devlog" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2; text-decoration: none; font-weight: 500; font-size: 17px">Devlog</a></div>
+<a href="#podpora" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; background: #FFB900; color: #14120F; font-weight: 600; font-size: 17px; text-decoration: none; border-radius: 6px; min-height: 44px; padding: 0 18px">Podporiť hru</a>
+</nav>
+<div style="position: relative; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 24px; padding: 40px max(clamp(20px, 5vw, 72px), calc((100% - 1240px) / 2)) 72px">
+<h1 style="margin: 0; line-height: 0"><img src="img/nazov.png" width="1000" height="427" alt="Survive Slovakia" style="display: block; width: min(560px, 84vw); height: auto"></h1>
+<p style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(32px, 3.6vw, 48px)">Prežiješ Slovensko?</p>
+<p style="margin: 0; max-width: 34em; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.55">Hra zo skutočného Slovenska v mierke 1&nbsp;:&nbsp;1. Začíname Banskou Bystricou, dom po dome, a postupne pridáme celú krajinu.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#devlog" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; background: #FFB900; color: #14120F; font-weight: 600; font-size: 17px; text-decoration: none; border-radius: 6px; ">Pozrieť devlog</a>
+<a href="https://www.instagram.com/surviveslovakia/" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; background: #14120F; color: #F4EEE2; font-weight: 600; font-size: 17px; text-decoration: none; border-radius: 6px; ">Sledovať vývoj</a>
+</div>
+</div>
+</header>
+<main>
+
+<section id="hra" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 5vw, 64px)">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: clamp(28px, 5vw, 72px)">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(40px, 5.4vw, 72px); color: #F4EEE2">Ulice, ktoré poznáš</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #DDD6CA">Domy staviame podľa skutočných budov. Vymyslené sú len názvy firiem a značky áut. K tomu staré autá, výtlky, ľudia na terasách a humor, ktorý pochopí každý, kto tu žije.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #DDD6CA">Budeš pracovať, jazdiť po meste, platiť nájom a rozhodovať sa. Poctivo, alebo cez známeho, čo to vybaví.</p>
+</div>
+<img loading="lazy" src="img/sud.jpg" width="1920" height="1083" alt="Hráč v modrej mikine pred červenou budovou súdu" style="flex: 1.5 1 420px; min-width: 0; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 6px">
+</div>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(28px, 3vw, 40px)">Štyri začiatky, jeden príbeh</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 18px; border-top: 2px solid #FFB900"><h3 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1; color: #F4EEE2">Bohatá rodina</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #C9C2B6">Vyrastáš v peniazoch, kým ťa otec neodstrihne.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 18px; border-top: 2px solid #FFB900"><h3 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1; color: #F4EEE2">Dedina</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #C9C2B6">Z lazov do mesta, kde nikoho nepoznáš.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 18px; border-top: 2px solid #FFB900"><h3 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1; color: #F4EEE2">Sídlisko</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #C9C2B6">Panelák v Sásovej a dlh, ktorý treba splatiť.</p></div>
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 18px; border-top: 2px solid #FFB900"><h3 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.1; color: #F4EEE2">Návrat zo zahraničia</h3><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #C9C2B6">Po rokoch doma a všetko je trochu inak.</p></div>
+</div></div>
+</div></section>
+
+<section id="zabery" style="padding: 0 clamp(20px, 5vw, 72px) clamp(56px, 8vw, 112px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(40px, 5.4vw, 72px); color: #F4EEE2">Zábery priamo z hry</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(max(160px, 30%), 1fr)); gap: 28px clamp(14px, 2vw, 24px)">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/nam.jpg" width="900" height="1125" alt="Námestie SNP s fontánou pri pohľade z veže" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Námestie SNP z veže</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/dolna.jpg" width="900" height="1125" alt="Hráč kráča po Dolnej ulici medzi chodcami" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Prechádzka Dolnou ulicou</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/barbden.jpg" width="900" height="1125" alt="Barbakan so žltou vežou pod modrou oblohou" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Barbakan</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/vlak.jpg" width="900" height="1125" alt="Výklad kaviarne Nočný vlak so žltými stoličkami" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Espresso Nočný vlak</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/horna.jpg" width="900" height="1125" alt="Žltá rohová budova s vežičkami na Hornej ulici" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Horná ulica</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 10px"><img loading="lazy" src="img/vecer.jpg" width="1080" height="1350" alt="Prázdne námestie s hodinovou vežou pri západe slnka" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px"><figcaption style="font-size: 16px; color: #C9C2B6">Večer na námestí</figcaption></figure>
+</div></div></section>
+
+<section id="stav" style="background: #EFE8DA; color: #1B1815; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 16px"><h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(40px, 5.4vw, 72px); color: #1B1815">Kde práve sme</h2>
+<p style="margin: 0; max-width: 38em; font-size: 19px; line-height: 1.6">Hra je vo vývoji. Nič nesľubujeme skôr, ako to stojí, preto tu vždy nájdeš, čo je hotové a čo ešte nie.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 40px 36px">
+<div style="display: flex; flex-direction: column; gap: 18px"><h3 style="margin: 0; align-self: flex-start; padding: 7px 14px; background: #1F6B3A; color: #FFFFFF; border-radius: 4px; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.2">V hre</h3><ul style="margin: 0; padding: 0; list-style: none; font-size: 18px; line-height: 1.45; color: #1B1815"><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Námestie SNP</li><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Prvé ulice v centre Banskej Bystrice</li><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Chodci, kaviarne a zvuky mesta</li><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Plaketa s menami prvých followerov</li></ul></div>
+<div style="display: flex; flex-direction: column; gap: 18px"><h3 style="margin: 0; align-self: flex-start; padding: 7px 14px; background: #FFB900; color: #14120F; border-radius: 4px; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.2">Pripravujeme</h3><ul style="margin: 0; padding: 0; list-style: none; font-size: 18px; line-height: 1.45; color: #1B1815"><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Zvyšok mesta a sídliská</li><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Autá, autobusy a trolejbusy</li><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Počasie, mapa a menu</li><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Misie a príbeh</li></ul></div>
+<div style="display: flex; flex-direction: column; gap: 18px"><h3 style="margin: 0; align-self: flex-start; padding: 7px 14px; background: #1B1815; color: #F4EEE2; border-radius: 4px; font-family: 'Saira Condensed', sans-serif; font-weight: 700; font-size: 22px; line-height: 1.2">Neskôr</h3><ul style="margin: 0; padding: 0; list-style: none; font-size: 18px; line-height: 1.45; color: #1B1815"><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">12 obcí v okolí Bystrice</li><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Predbežný prístup na Steame</li><li style="padding: 13px 0; border-top: 1px solid #C9C0AE">Ďalšie časti Slovenska, pre majiteľov hry zadarmo</li></ul></div>
+</div></div></section>
+
+<section id="devlog" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(28px, 5vw, 72px)">
+<a href="https://www.youtube.com/@surviveslovakia" aria-label="Pozrieť devlog 1 na YouTube" style="position: relative; display: block; flex: 1.6 1 420px; min-width: 0"><img loading="lazy" src="img/dev.jpg" width="1280" height="720" alt="Miniatúra videa Devlog 1, Prežiješ Slovensko?" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px"><span style="position: absolute; left: 20px; bottom: 20px; display: flex; align-items: center; justify-content: center; width: 68px; height: 68px; border-radius: 50%; background: #FFB900"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="#14120F"><path d="M7 4l14 8-14 8z"></path></svg></span></a>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 22px">
+<h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(40px, 5.4vw, 72px); color: #F4EEE2">Pozeraj, ako rastie</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.65; color: #DDD6CA">V devlogoch ukazujeme nové ulice, chyby z testovania aj porovnanie so skutočnosťou.</p>
+<a href="https://www.youtube.com/@surviveslovakia" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; background: #F4EEE2; color: #14120F; font-weight: 600; font-size: 17px; text-decoration: none; border-radius: 6px; ">Devlogy na YouTube</a>
+</div></div></section>
+
+<section id="podpora" style="background: #FFB900; color: #14120F; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(36px, 6vw, 88px)">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(40px, 5.4vw, 72px); color: #14120F">Pomôž nám postaviť Slovensko</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.6">Hru robíme vo vlastnom čase a za vlastné peniaze. Ak sa ti páči, môžeš prispieť, koľko chceš. Je to úplne dobrovoľné.</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.6">Peniaze pôjdu na nástroje, zvuky, dabing a techniku, na ktorej hra vzniká.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6">Príspevok nie je kúpa ani predobjednávka hry. Hra je ešte vo vývoji.</p>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; background: #14120F; color: #F4EEE2; border-radius: 10px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 22px">
+<div role="group" aria-label="Ako často" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<button type="button" class="f" data-f="raz" aria-pressed="true">Jednorazovo</button><button type="button" class="f" data-f="mesiac" aria-pressed="false">Každý mesiac</button>
+</div>
+<div role="group" aria-label="Suma" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
+<button type="button" class="s" data-s="5" aria-pressed="true">5 €</button><button type="button" class="s" data-s="10" aria-pressed="false">10 €</button><button type="button" class="s" data-s="15" aria-pressed="false">15 €</button>
+</div>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 17px">Iná suma, najmenej 5 €
+<input type="number" min="5" inputmode="numeric" id="own" style="min-height: 50px; box-sizing: border-box; width: 100%; padding: 0 14px; border: 2px solid #6F685D; border-radius: 6px; background: #211E1A; color: #F4EEE2; font: 500 18px 'Saira', sans-serif"></label>
+<button type="button" id="send" style="min-height: 58px; border: 0; border-radius: 6px; background: #FFB900; color: #14120F; font: 600 19px 'Saira', sans-serif; cursor: pointer">Prispieť 5 €</button>
+<p id="msg" aria-live="polite" style="margin: 0; font-size: 16px; line-height: 1.5; color: #C9C2B6">Mesačný príspevok zrušíš kedykoľvek.</p>
+</div></div></section>
+
+<section id="pomoc" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 6vw, 88px)">
+<img loading="lazy" src="img/plaketa.jpg" width="900" height="1125" alt="Plaketa v tvare Slovenska s menami followerov na dlažbe námestia" style="flex: 1 1 340px; min-width: 0; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 6px">
+<div style="flex: 1.1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(40px, 5.4vw, 72px); color: #F4EEE2">Pomôžeš aj bez peňazí</h2>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 20px">
+<li style="display: flex; flex-direction: column; gap: 4px"><strong style="font-weight: 600; font-size: 19px">Sleduj nás a pošli to ďalej</strong><span style="font-size: 17px; line-height: 1.5; color: #C9C2B6">Prví followeri už majú svoj nick na plakete priamo na námestí v hre.</span></li>
+<li style="display: flex; flex-direction: column; gap: 4px"><strong style="font-weight: 600; font-size: 19px">Pošli fotky svojej ulice</strong><span style="font-size: 17px; line-height: 1.5; color: #C9C2B6">Vlastné fotky domov a dvorov nám pomáhajú postaviť ich presne.</span></li>
+<li style="display: flex; flex-direction: column; gap: 4px"><strong style="font-weight: 600; font-size: 19px">Napíš, čo nesedí</strong><span style="font-size: 17px; line-height: 1.5; color: #C9C2B6">Poznáš Bystricu lepšie ako my? Povedz nám, čo máme opraviť.</span></li>
+</ul>
+<div style="display: flex"><a href="mailto:surviveslovakia@gmail.com" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; background: #F4EEE2; color: #14120F; font-weight: 600; font-size: 17px; text-decoration: none; border-radius: 6px; ">Napísať nám</a></div>
+</div></div></section>
+
+</main>
+<footer style="background: #0D0B0A">
+<img loading="lazy" src="img/relief.jpg" width="2000" height="672" alt="Survive Slovakia, trojrozmerná mapa Slovenska s dopravnou značkou" style="display: block; width: 100%; height: auto">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding: 24px max(clamp(20px, 5vw, 72px), calc((100% - 1240px) / 2)) 32px; font-size: 16px; color: #C9C2B6">
+<span style="margin-right: auto; max-width: 34em; line-height: 1.5">© 2026 Survive Slovakia<br>Web nepoužíva cookies ani meranie návštevnosti. Beží na GitHub Pages, ktorý z bezpečnostných dôvodov ukladá IP adresy.</span>
+<a href="https://www.instagram.com/surviveslovakia/" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2">Instagram</a><a href="https://www.tiktok.com/@survive_slovakia" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2">TikTok</a><a href="https://www.youtube.com/@surviveslovakia" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2">YouTube</a><a href="mailto:surviveslovakia@gmail.com" style="display: inline-flex; align-items: center; min-height: 44px; color: #F4EEE2">surviveslovakia@gmail.com</a>
+</div></footer>
+</div>
+
+<script>
+(function () {
+  var KOFI = '', freq = 'raz', sum = 5, $ = function (q) { return document.querySelectorAll(q); };
+  var own = $('#own')[0], send = $('#send')[0], msg = $('#msg')[0];
+  function amount() { return own.value !== '' ? Number(own.value) : sum; }
+  function draw() {
+    $('.f').forEach(function (e) { e.setAttribute('aria-pressed', e.dataset.f === freq); });
+    $('.s').forEach(function (e) { e.setAttribute('aria-pressed', own.value === '' && Number(e.dataset.s) === sum); });
+    var a = amount();
+    send.textContent = a >= 5 ? 'Prispieť ' + String(a).replace('.', ',') + ' €' + (freq === 'mesiac' ? ' mesačne' : '') : 'Najmenej 5 €';
+    msg.textContent = 'Mesačný príspevok zrušíš kedykoľvek.';
+  }
+  $('.f').forEach(function (e) { e.onclick = function () { freq = e.dataset.f; draw(); }; });
+  $('.s').forEach(function (e) { e.onclick = function () { sum = Number(e.dataset.s); own.value = ''; draw(); }; });
+  own.oninput = draw;
+  send.onclick = function () {
+    if (!(amount() >= 5)) { own.focus(); return; }
+    if (KOFI) { msg.textContent = 'Sumu potvrdíš na Ko-fi.'; window.open(KOFI, '_blank', 'noopener'); }
+    else msg.textContent = 'Príspevky ešte len pripravujeme. Ďakujeme, že chceš pomôcť.';
+  };
+})();
+</script>
+</body>
+</html>
