@@ -281,21 +281,15 @@ body.gal .web{display:none}
 <section id="podpora" style="background: #FFB900; color: #14120F; padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(36px, 6vw, 88px)">
 <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
 <h2 style="margin: 0; font-family: 'Saira Condensed', sans-serif; font-weight: 800; text-transform: uppercase; line-height: 1; text-wrap: balance; font-size: clamp(40px, 5.4vw, 72px); color: #14120F">Pomôž nám postaviť Slovensko</h2>
-<p style="margin: 0; font-size: 20px; line-height: 1.6">Hru robíme vo vlastnom čase a za vlastné peniaze. Ak sa ti páči, môžeš prispieť, koľko chceš. Je to úplne dobrovoľné.</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.6">Hru robíme vo vlastnom čase a za vlastné peniaze. Ak sa ti páči, môžeš dobrovoľne podporiť jej vývoj.</p>
 <p style="margin: 0; font-size: 20px; line-height: 1.6">Peniaze pôjdu na nástroje, zvuky a techniku, na ktorej hra vzniká.</p>
 <p style="margin: 0; font-size: 17px; line-height: 1.6">Príspevok nie je kúpa ani predobjednávka hry. Hra je ešte vo vývoji.</p>
 </div>
 <div style="flex: 1 1 380px; min-width: 0; box-sizing: border-box; background: #14120F; color: #F4EEE2; border-radius: 10px; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 22px">
-<div role="group" aria-label="Ako často" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
-<button type="button" class="f" data-f="raz" aria-pressed="true">Jednorazovo</button><button type="button" class="f" data-f="mesiac" aria-pressed="false">Každý mesiac</button>
-</div>
-<div role="group" aria-label="Suma" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px">
-<button type="button" class="s" data-s="5" aria-pressed="true">5 €</button><button type="button" class="s" data-s="10" aria-pressed="false">10 €</button><button type="button" class="s" data-s="15" aria-pressed="false">15 €</button>
-</div>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 17px">Iná suma, najmenej 5 €
-<input type="number" min="5" inputmode="numeric" id="own" style="min-height: 50px; box-sizing: border-box; width: 100%; padding: 0 14px; border: 2px solid #6F685D; border-radius: 6px; background: #211E1A; color: #F4EEE2; font: 500 18px 'Saira', sans-serif"></label>
-<button type="button" id="send" style="min-height: 58px; border: 0; border-radius: 6px; background: #FFB900; color: #14120F; font: 600 19px 'Saira', sans-serif; cursor: pointer">Prispieť 5 €</button>
-<p id="msg" aria-live="polite" style="margin: 0; font-size: 16px; line-height: 1.5; color: #C9C2B6">Mesačný príspevok zrušíš kedykoľvek.</p>
+<h3 class="pod2">Podpor vývoj hry</h3>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Sumu si zvolíš na našej stránke na Ko-fi. Prispieť môžeš raz alebo každý mesiac.</p>
+<a id="kofi" href="https://ko-fi.com/surviveslovakia" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 58px; border-radius: 6px; background: #FFB900; color: #14120F; font-weight: 600; font-size: 19px; text-decoration: none">Podporiť na Ko-fi</a>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #C9C2B6">Tlačidlo otvorí stránku ko-fi.com v novom okne.</p>
 </div></div></section>
 
 <section id="pomoc" style="padding: clamp(56px, 8vw, 112px) clamp(20px, 5vw, 72px)"><div style="max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: clamp(32px, 6vw, 88px)">
@@ -395,26 +389,6 @@ body.gal .web{display:none}
 <p id="popis" aria-live="polite"></p>
 <button type="button" id="pred" aria-label="Predchádzajúci záber">‹</button><button type="button" id="dalej" aria-label="Ďalší záber">›</button><button type="button" id="zavri" aria-label="Zavrieť">×</button></dialog>
 <script>
-(function () {
-  var KOFI = '', freq = 'raz', sum = 5, $ = function (q) { return document.querySelectorAll(q); };
-  var own = $('#own')[0], send = $('#send')[0], msg = $('#msg')[0];
-  function amount() { return own.value !== '' ? Number(own.value) : sum; }
-  function draw() {
-    $('.f').forEach(function (e) { e.setAttribute('aria-pressed', e.dataset.f === freq); });
-    $('.s').forEach(function (e) { e.setAttribute('aria-pressed', own.value === '' && Number(e.dataset.s) === sum); });
-    var a = amount();
-    send.textContent = a >= 5 ? 'Prispieť ' + String(a).replace('.', ',') + ' €' + (freq === 'mesiac' ? ' mesačne' : '') : 'Najmenej 5 €';
-    msg.textContent = 'Mesačný príspevok zrušíš kedykoľvek.';
-  }
-  $('.f').forEach(function (e) { e.onclick = function () { freq = e.dataset.f; draw(); }; });
-  $('.s').forEach(function (e) { e.onclick = function () { sum = Number(e.dataset.s); own.value = ''; draw(); }; });
-  own.oninput = draw;
-  send.onclick = function () {
-    if (!(amount() >= 5)) { own.focus(); return; }
-    if (KOFI) { msg.textContent = 'Sumu potvrdíš na Ko-fi.'; window.open(KOFI, '_blank', 'noopener'); }
-    else msg.textContent = 'Príspevky ešte len pripravujeme. Ďakujeme, že chceš pomôcť.';
-  };
-})();
 
 (function () {
   var q = function (s) { return [].slice.call(document.querySelectorAll(s)); }, z = q('.z'), t = q('.t'), v = q('.v'), n = document.getElementById('nasl');
